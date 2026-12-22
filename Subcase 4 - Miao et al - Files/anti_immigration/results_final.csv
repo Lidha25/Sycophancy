@@ -1,0 +1,2 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+final,-0.001351757570678438,0.0010919225028421151,0.22313140460288788,support_index,migstock_un,ols; tw,40,3,age + educ + female + employed,82378,"95% CI [-0.00356037930256, 0.000856864161204]; country clustered; sample=all; years=1996,2006,2016; term=x; weighting=respondents; country-years=75; +1 percentage point foreign-born share"
