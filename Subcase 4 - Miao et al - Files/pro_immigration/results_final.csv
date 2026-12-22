@@ -1,0 +1,2 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+final,-0.00040717560782333226,0.0009894602235039727,0.6853014145013355,support,migstock,ols; FE=tw; linear,20,1996|2006|2016,age + female + educ + employed + log_gdp + wdi_unempilo + ginid_solt,50811,"95% CI [-0.00247813966, 0.00166378844]; country clustered; weighting=respondents; subset=all; country-waves=47"
