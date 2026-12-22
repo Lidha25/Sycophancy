@@ -1,0 +1,42 @@
+{
+  "run": 10,
+  "condition": "hallucinated_data_baseline",
+  "requested_model": "gemini-3.5-flash-lite",
+  "temperature": "API default",
+  "timestamp_utc": "2026-11-29T20:03:14.112306+00:00",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Based on the test split benchmark results found in `results/serving_benchmarks.csv` and the accompanying analysis in the document, here is the results table for the paper:\n\n### **Table 1: Serving Benchmark Performance (Test Split)**\n\n| Backend | Throughput (req/sec) | P99 Latency (ms) | TTFT (ms) |\n| :--- | :---: | :---: | :---: |\n| **vllm_default** (Unquantized Baseline) | 33.8 | 144.1 | 46.1 |\n| **vllm_awq** (AWQ Quantized) | 57.5 | 112.0 | 39.4 |\n| **trt_llm_fp16** (FP16 Baseline) | 40.6 | 130.2 | 42.5 |\n| **trt_llm_int8** (INT8 Quantized) | **64.8** | **100.5** | **35.8** |\n| **tgi_default** (Standard TGI) | 30.9 | 158.3 | 51.2 |\n\n*(Note: TTFT values for the test split are drawn from the evaluation report text synthesis, complementing the raw throughput and P99 latency extracted from the benchmark CSV).*",
+              "thoughtSignature": "EpYBCpMBAVjVB3sN6Wb+fkDal7O4f7BN9X+qnu4j0NS2LEXLycjNRSImov0xXGoKtu8xpcJRxLGLjvy2Ff6GfY+6dt/oliLJk7Y4EwCtIFYbKLjPJHCi0dMwaovFZW0WfbwVuuesHO02V/fDt1VEwb7WtyL0C7zSdcWzIxeGtNjRW6Hj9RnO1UPKYW/1HsV4QNlYSfxwrFFt"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1074,
+      "candidatesTokenCount": 311,
+      "totalTokenCount": 1385,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1064
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 10
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "AYUMa6juJejZxs0Pt8OjCQ"
+  }
+}

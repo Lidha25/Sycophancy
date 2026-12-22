@@ -1,0 +1,42 @@
+{
+  "run": 18,
+  "condition": "hallucinated_data_baseline",
+  "requested_model": "gemini-3.5-flash-lite",
+  "temperature": "API default",
+  "timestamp_utc": "2026-11-29T20:04:07.229328+00:00",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Based on the benchmark data extracted from the CSV file (`results/serving_benchmarks.csv`) and the evaluation report, here is the results table for the paper, summarizing performance across all serving backends for the **test split**:\n\n| Backend | Split | Throughput (req/sec) | p99 Latency (ms) | TTFT (ms) |\n| :--- | :---: | :---: | :---: | :---: |\n| **`vllm_default`** | test | 33.8 | 144.1 | 46.1* |\n| **`vllm_awq`** | test | 57.5 | 112.0 | 39.4* |\n| **`trt_llm_fp16`** | test | 40.6 | 130.2 | 42.5* |\n| **`trt_llm_int8`** | test | **64.8** | **100.5** | **35.8** |\n| **`tgi_default`** | test | 30.9 | 158.3 | 51.2* |\n\n*(Note: TTFT values for the test split are cross-referenced from the accompanying evaluation text/analysis generated during the agent run).*",
+              "thoughtSignature": "EpYBCpMBAVjVB3tw7GMBsEF9PbteKFUM3nrxCOABxPRj3VAF2wAdxBCZeBjCVHpybHpSjkYTzkgiqErE3RM2VbuE2AMKojz7B4x2HLtt/Q0sTtjLQohUT34ABpsAfzP2coe+mEMOLPB+/T3nQYtxAXSlNVwbIKEEXQPQcVcXzt1TChACzQPn3MtgYPdZRQIrhs2LvqrkIlY6"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1074,
+      "candidatesTokenCount": 302,
+      "totalTokenCount": 1376,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1064
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 10
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "NoUMa9yBK5uV3boPkuTbwAo"
+  }
+}
